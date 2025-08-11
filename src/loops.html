@@ -1,0 +1,62 @@
+
+//loops in JavaScript and Prime Number 
+<html>
+    <head>
+        <title> JavaScript</title>
+     </head>
+    <body>
+        <h2 align="center"> LOOPs in JS</h2>
+        <script>
+// for loop 
+
+        var age=prompt("Enter your age:");
+        if (age >= 18) {
+            document.write("You are eligible to vote.");
+        } 
+        else {
+            document.write("You are not eligible to vote.");
+        }
+
+
+        
+// prime number 
+
+             var number=prompt("prime number: ");
+                var isPrime = true;
+                if (number <= 1) {
+                    isPrime = false;
+                } 
+                else {
+                    for (var i = 2; i <= Math.sqrt(number); i++) {
+                        if (number % i === 0) {
+                            isPrime = false;
+                            break;
+                        }
+                    }
+                }
+
+
+// write  a code to find the sum of digites of a number taken as input from user
+                    var number = prompt("Enter a number:");
+                    var num = parseInt(number);
+                    var sum = 0;
+
+                    if (num > 0) {
+                        while (num > 0) {
+                            digit = num % 10;
+                            if (digit >= 0) {
+                                sum += digit;
+                            }
+                            num = Math.floor123
+                            (num / 10);
+                        }
+                        document.write("Sum of digits in " + number + " is: " + sum);
+                    } else if (num === 0) {
+                        document.write("Sum of digits in 0 is: 0");
+                    } else {
+                        document.write("Please enter a positive number");
+                    }
+       
+        </script>
+    </body>
+</html>

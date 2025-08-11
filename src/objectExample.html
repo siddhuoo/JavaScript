@@ -1,0 +1,68 @@
+
+// Object Example in JavaScript
+
+<html>
+    <head>
+        <title>Object Example</title>
+     </head>
+     <body>
+        <h1> object example</h1>
+        <script>
+        //creating object using object literal
+            var thar={
+                brand:"mahindra",
+                color:"black",
+                price:1000000
+            }
+            var s_class={
+                brand:"mercedes",
+                color:"white",
+                price:100000
+            }
+            document.write(c_class.price);
+            document.write(thar.brand);
+
+       //using new keyword
+            var compass =new new Object();
+            compass.brand="jeep";
+            compass.color="red";
+            compass.price=500000;
+
+            document.write(compass.brand);
+            document.write(compass.color);
+
+        //using constructor 
+            function car(brand, color, price)
+            {
+                this.brand=brand;
+                this.color=color;
+                this.price=price;
+            }
+            var c_class=new car("mercedes","white",1000000);
+            var scorpio=new car("mahindra","black",500000);
+            var phantom=new car("rolls royce","white",10000000);
+
+            document.write(phantom.color);
+            // document.write(scorpio.brand);
+            // document.write(c_class.brand);
+
+            var fortuner={
+                brand:"toyota",
+                color:"black",
+                price:800000
+            }
+
+            var swift={
+                brand:"maruti",
+                color:"red",
+                price:500000
+            }
+            function diaplay(car=swift)
+            {
+                document.write(car.color)
+
+            }
+            diaplay();
+        </script>
+     </body>
+</html>

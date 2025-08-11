@@ -1,0 +1,37 @@
+
+// Split Example in JavaScript
+
+<html>
+    <head>
+        <title> Split </title>
+    </head>
+    <body>
+        <h2 align="center">Split Method Example</h2>
+        <script>
+
+     //Example 1
+        var str ="banana";
+
+        var a=str.split("n");
+        var rev =a.reverse();
+        var rev_j=a.join();
+
+        document.write(rev_j+"<br>")
+
+     //Example 2
+        var s="good morning and happy raksha bandhan to all";
+        var x=s.split(" ").reverse().join(" ");
+        document.write(x)
+
+     //Example 3
+        var k="i am so happy bro and exited";
+        var words=k.split(" ");
+        for (i=0;i<words.length;i++){
+            words[i]=words[i].split("").reverse().join("")
+        }
+        var rev_sen=words.join(" ");
+
+        document.write(rev_sen+"<br>")
+      </script>
+    </body>
+</html>
